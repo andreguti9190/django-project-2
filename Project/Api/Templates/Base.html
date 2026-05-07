@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitio Web Oficial</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/agregar.css' %}">
+</head>
+
+<body>
+
+    <!-- header.encabezado>img+nav.menu>a*4 + Enter -->
+    <header class="encabezado">
+        <img src="{% static 'src/Logo.png' %}" alt="Logotipo">
+        <nav class="menu">
+            <a href="">Nosotros</a>
+            <a href="">Galeria</a>
+            <a href="{% url 'Agregar' %}">Productos</a>
+            <a href="" class="btnC">Contactos</a>
+        </nav>
+    </header>
+
+    <section class="intermedio">
+        <img src="{% static 'src/Productos/a.png' %}" alt="img1">
+        <img src="{% static 'src/Productos/b.png' %}" alt="img2">
+        <img src="{% static 'src/Productos/c.png' %}" alt="img3">
+        <img src="{% static 'src/Productos/d.png' %}" alt="img4">
+        <img src="{% static 'src/Productos/e.png' %}" alt="img5">
+    </section>
+
+    <main>
+        {% block Andre %}
+            <h1 class="titulo">Ultimos Albumes</h1>
+            <div class="list-productos">
+            {% for i in tabla %}
+            <div class="producto">
+                <h1 class="nombreproducto">{{ i.Nombre }}</h1>
+                <h2 class="precioproducto">Precio:{{ i.Precio }}</h2>
+                <h3 class="stockproducto">Stock:{{ i.Stock }}</h3>
+                <p class="descripcionproducto">{{ i.Descripcion }}</p>
+            </div>
+            {% endfor %}
+            </div>
+        {% endblock %}
+    </main>
+    <footer></footer>
+</body>
+
+</html>

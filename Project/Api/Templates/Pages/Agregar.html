@@ -1,0 +1,15 @@
+{% extends 'Base.html' %}
+
+{% load static %}
+
+{% block Andre %}
+<div class="formulario_contenedor">
+    <form action="" method="post">
+        <img src="{% static 'src/Productos/a.png' %}" alt="">
+        {{Formulario}}
+        {% csrf_token %}
+        <input type="submit" class="btnRegistrar" value="Registrar">
+        <p>{{mensaje}}</p>
+    </form>
+</div>
+{% endblock %}

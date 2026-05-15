@@ -10,14 +10,14 @@
 }
 
 :root {
-  --color-bg: #0a0a0a;
-  --color-bg-card: #141414;
-  --color-bg-hover: #1a1a1a;
-  --color-text: #fafafa;
+  --color-bg: #ffffff;
+  --color-bg-card: #dadada;
+  --color-bg-hover: #dddddd;
+  --color-text: #000000;
   --color-text-muted: #a1a1a1;
   --color-primary: #ffd519;
   --color-primary-hover: #f9f516;
-  --color-border: #262626;
+  --color-border: #eeeeee;
   --font-sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
   --radius: 12px;
   --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
